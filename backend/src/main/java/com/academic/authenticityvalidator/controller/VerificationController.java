@@ -19,7 +19,6 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api")
-@CrossOrigin(originPatterns = {"http://localhost:*", "http://127.0.0.1:*"}, allowCredentials = "true")
 public class VerificationController {
 
     private static final List<String> ALLOWED_EXTENSIONS = Arrays.asList("pdf", "docx", "txt", "png", "jpg", "jpeg");
