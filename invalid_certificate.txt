@@ -1,0 +1,7 @@
+Degree Certificate
+Student Name: Fake Student
+Register Number: REG-999-999
+University: Fake University
+Department: Fake Department
+Year of Passing: 2099
+Certificate Number: CERT-999-999

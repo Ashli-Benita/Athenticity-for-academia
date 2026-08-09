@@ -1,0 +1,9 @@
+Degree Certificate
+Student Name: TEST STUDENT
+Register Number: REG-2025-999
+University: SAMPLE ENGINEERING COLLEGE
+Department: Information Technology
+Degree: Bachelor of Technology
+Year of Passing: 2025
+Certificate Number: CERT-2025-999
+Issue Date: 2025-05-15

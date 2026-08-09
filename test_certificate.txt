@@ -1,0 +1,9 @@
+Degree Certificate
+Student Name: John Doe
+Register Number: REG-2024-001
+University: Anna University
+Department: Computer Science and Engineering
+Year of Passing: 2024
+Certificate Number: CERT-2024-001
+Issue Date: 2024-06-15
+Grade: First Class with Distinction
